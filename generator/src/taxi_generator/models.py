@@ -8,13 +8,14 @@ class Driver: #Справочник водители
     driver_id: int
     full_name: str
     phone: str
-    license: str
+    license_number: str
     rating: float
     experience_years: int
-    hire_date: date
+    hired_at: date
     car_model: str
     plate_number: str
     car_class: str
+    city: str
 
 @dataclass(frozen=True, slots=True)
 class Tariff:
@@ -24,6 +25,7 @@ class Tariff:
     base_fare: float         # цена посадки
     min_fare: float          # минимальная стоимость поездки
     demand_coefficient: float
+    city: str
 
 @dataclass(frozen=True, slots=True)
 class Trip:
@@ -39,4 +41,6 @@ class Trip:
     price: float
     passenger_rating: int | None   # оценка пассажира; у отменённых поездок None
     payment_method: str
-    status: str              # Завершена / Отменена_пассажиром / Отменена_водителем
+    status: str
+    city: str
+    # Завершена / Отменена_пассажиром / Отменена_водителем
