@@ -43,4 +43,4 @@ class Trip:
     payment_method: str
     status: str
     city: str
-    # Завершена / Отменена_пассажиром / Отменена_водителем
+
