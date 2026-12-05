@@ -24,7 +24,7 @@ def calc_price(tariff: Tariff, distance_km: float) -> float:
 
 def calc_duration_min(rng: random.Random, distance_km: float) -> float:
     if distance_km > 20:  # загородная трасса - едем быстро
-        speed_kmh = rng.uniform(45, 65)
+        speed_kmh = rng.uniform(60, 100)
     else:  # город: пробки, светофоры
         speed_kmh = min(40.0, max(15.0, rng.gauss(26, 5)))
     return round(distance_km / speed_kmh * 60, 1)
