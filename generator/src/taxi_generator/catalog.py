@@ -60,7 +60,6 @@ BASE_TARIFFS = [
 PHONE_CODES = ["914", "924", "984", "902"]
 
 def build_tariffs() -> list[Tariff]:
-
     tariffs: list[Tariff] = []
     tariff_id = 1
     for city, info in CITIES.items():
@@ -79,6 +78,8 @@ def build_tariffs() -> list[Tariff]:
             )
             tariff_id += 1
     return tariffs
+
+
 def _full_name(rng: random.Random) -> str:
     surname = rng.choice(MALE_SURNAMES)
     patronymic = rng.choice(MALE_PATRONYMICS)
